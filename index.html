@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LuxeGlam - Salon, Boutique & Skincare Kenya</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Syne:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            heading: ['"Syne"', 'sans-serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          },
+          colors: {
+            matte: {
+              bg: '#F5F3EF',        /* Warm matte background (no glare) */
+              card: '#FFFFFF',      /* Crisp structured container */
+              dark: '#1C1917',      /* Deep matte charcoal text/accents */
+              muted: '#78716C',     /* Muted subtle text */
+              border: '#E7E2D9',    /* Soft non-shiny border */
+              accent: '#8C6D58',    /* Elegant matte mocha/earth tone */
+              accentHover: '#705442',
+              sand: '#EFECE6'
+            }
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-matte-bg text-matte-dark font-sans antialiased selection:bg-matte-accent selection:text-white">
+
+  <div class="bg-matte-dark text-white text-[11px] py-2 px-6">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2">
+      <div class="flex items-center space-x-4">
+        <span><i class="fa-solid fa-location-dot text-matte-accent mr-1.5"></i><strong>Kakuma 3 Market Branch</strong> (Turkana County)</span>
+      </div>
+      <div class="flex items-center space-x-4">
+        <a href="tel:+254700000000" class="hover:text-matte-accent transition"><i class="fa-solid fa-phone mr-1"></i> +254 700 000 000</a>
+        <span>•</span>
+        <span>Mon - Sat: 8:00 AM - 7:00 PM</span>
+      </div>
+    </div>
+  </div>
+
+  <nav class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between sticky top-0 bg-matte-bg/95 backdrop-blur-md z-50 border-b border-matte-border">
+    <a href="index.html" class="font-heading text-2xl font-extrabold tracking-tight text-matte-dark">
+      LUXE<span class="text-matte-accent">GLAM</span>
+    </a>
+    
+    <div class="hidden lg:flex items-center space-x-8 text-xs font-semibold uppercase tracking-wider text-matte-dark">
+      <a href="index.html#home" class="hover:text-matte-accent transition">Home</a>
+      <a href="shop.html" class="hover:text-matte-accent transition">Fashion Shop</a>
+      <a href="booking.html" class="hover:text-matte-accent transition">Book Appointment</a>
+      <a href="location.html" class="hover:text-matte-accent transition">Locations</a>
+      <a href="contact.html" class="hover:text-matte-accent transition">Contact</a>
+    </div>
+
+    <div class="flex items-center space-x-4">
+      <a href="shop.html" class="relative p-2 text-matte-dark hover:text-matte-accent transition">
+        <i class="fa-solid fa-bag-shopping text-lg"></i>
+        <span class="absolute top-0 right-0 bg-matte-accent text-white text-[9px] font-bold w-4 h-4 rounded-full flex items-center justify-center">2</span>
+      </a>
+      <a href="booking.html" class="bg-matte-dark hover:bg-matte-accent text-white px-5 py-2.5 rounded-xl text-xs font-semibold tracking-wide transition duration-300">
+        Book Salon
+      </a>
+    </div>
+  </nav>
+
+  <section id="home" class="max-w-7xl mx-auto px-6 py-10 md:py-16">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+      
+      <div class="lg:col-span-6 space-y-6">
+        <span class="inline-block bg-matte-sand border border-matte-border text-matte-accent font-semibold text-xs px-3.5 py-1.5 rounded-full uppercase tracking-widest">
+          Premium Beauty & Boutique
+        </span>
+        <h1 class="font-heading text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight text-matte-dark">
+          Refined Style. Pure Luxury.
+        </h1>
+        <p class="text-sm text-matte-muted leading-relaxed max-w-lg">
+          Discover high-end beauty treatments, authentic skincare, and curated fashion collections at our <strong>Kakuma 3 Market</strong> branch.
+        </p>
+
+        <div class="flex flex-wrap gap-4 pt-2">
+          <a href="shop.html" class="bg-matte-dark hover:bg-matte-accent text-white px-7 py-3.5 rounded-xl text-xs font-bold uppercase tracking-wider transition shadow-sm">
+            Shop Clothes & Shoes
+          </a>
+          <a href="booking.html" class="bg-matte-card hover:bg-matte-sand border border-matte-border text-matte-dark px-7 py-3.5 rounded-xl text-xs font-bold uppercase tracking-wider transition">
+            Book Treatment
+          </a>
+        </div>
+
+        <div class="grid grid-cols-3 gap-4 pt-6 border-t border-matte-border text-xs">
+          <div>
+            <p class="font-bold text-matte-dark text-base">4.9 ★</p>
+            <p class="text-matte-muted text-[11px]">Client Rating</p>
+          </div>
+          <div>
+            <p class="font-bold text-matte-dark text-base">1 Branch</p>
+            <p class="text-matte-muted text-[11px]">Kakuma 3 Market</p>
+          </div>
+          <div>
+            <p class="font-bold text-matte-dark text-base">100% Genuine</p>
+            <p class="text-matte-muted text-[11px]">Beauty Products</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="lg:col-span-6 grid grid-cols-2 gap-4">
+        <div class="space-y-4">
+          <div class="rounded-2xl overflow-hidden aspect-[4/5] bg-matte-sand border border-matte-border">
+            <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=600&q=80" alt="Fashion Collection" class="w-full h-full object-cover" />
+          </div>
+        </div>
+        <div class="space-y-4 pt-8">
+          <div class="rounded-2xl overflow-hidden aspect-[4/5] bg-matte-sand border border-matte-border">
+            <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=600&q=80" alt="Salon Facial Treatment" class="w-full h-full object-cover" />
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="fashion" class="max-w-7xl mx-auto px-6 py-12 scroll-mt-20 border-t border-matte-border">
+    
+    <div class="flex flex-col md:flex-row md:items-end justify-between mb-8 gap-4">
+      <div>
+        <span class="text-xs uppercase tracking-widest font-bold text-matte-accent block mb-1">01 / Boutique</span>
+        <h2 class="font-heading text-2xl md:text-3xl font-bold text-matte-dark">Dresses, Clothes & Shoes</h2>
+        <p class="text-xs text-matte-muted mt-1">Available for immediate pickup in Kakuma 3 Market & nationwide delivery.</p>
+      </div>
+
+      <div class="flex flex-wrap gap-2">
+        <button class="bg-matte-dark text-white text-xs font-semibold px-4 py-2 rounded-lg">All Products</button>
+        <button class="bg-matte-card hover:bg-matte-sand border border-matte-border text-matte-dark text-xs font-semibold px-4 py-2 rounded-lg transition">Dresses</button>
+        <button class="bg-matte-card hover:bg-matte-sand border border-matte-border text-matte-dark text-xs font-semibold px-4 py-2 rounded-lg transition">Outfits & Sets</button>
+        <button class="bg-matte-card hover:bg-matte-sand border border-matte-border text-matte-dark text-xs font-semibold px-4 py-2 rounded-lg transition">Shoes & Heels</button>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+      <div class="bg-matte-card rounded-2xl border border-matte-border overflow-hidden flex flex-col justify-between group">
+        <div>
+          <div class="aspect-[3/4] bg-matte-sand relative overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=600&q=80" alt="Satin Evening Dress" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+            <span class="absolute top-3 left-3 bg-matte-dark text-white text-[10px] font-bold px-2.5 py-1 rounded-md uppercase tracking-wider">Dress</span>
+          </div>
+          <div class="p-4">
+            <h3 class="font-bold text-sm text-matte-dark">Satin Evening Dinner Gown</h3>
+            <p class="text-[11px] text-matte-muted mt-0.5">Available in Emerald & Ruby Red</p>
+          </div>
+        </div>
+        <div class="px-4 pb-4 pt-2 border-t border-matte-border flex items-center justify-between">
+          <span class="font-heading font-bold text-base text-matte-dark">KSh 3,500</span>
+          <button onclick="alert('Added Satin Evening Gown to cart!');" class="bg-matte-sand hover:bg-matte-dark hover:text-white text-matte-dark px-3 py-2 rounded-lg text-xs font-semibold transition">
+            <i class="fa-solid fa-plus mr-1"></i> Add
+          </button>
+        </div>
+      </div>
+
+      <div class="bg-matte-card rounded-2xl border border-matte-border overflow-hidden flex flex-col justify-between group">
+        <div>
+          <div class="aspect-[3/4] bg-matte-sand relative overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=600&q=80" alt="Gold Heels" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+            <span class="absolute top-3 left-3 bg-matte-dark text-white text-[10px] font-bold px-2.5 py-1 rounded-md uppercase tracking-wider">Shoes</span>
+          </div>
+          <div class="p-4">
+            <h3 class="font-bold text-sm text-matte-dark">Luxe Ankle Strap Heels</h3>
+            <p class="text-[11px] text-matte-muted mt-0.5">Sizes: 37, 38, 39, 40, 41</p>
+          </div>
+        </div>
+        <div class="px-4 pb-4 pt-2 border-t border-matte-border flex items-center justify-between">
+          <span class="font-heading font-bold text-base text-matte-dark">KSh 3,800</span>
+          <button onclick="alert('Added Gold Heels to cart!');" class="bg-matte-sand hover:bg-matte-dark hover:text-white text-matte-dark px-3 py-2 rounded-lg text-xs font-semibold transition">
+            <i class="fa-solid fa-plus mr-1"></i> Add
+          </button>
+        </div>
+      </div>
+
+      <div class="bg-matte-card rounded-2xl border border-matte-border overflow-hidden flex flex-col justify-between group">
+        <div>
+          <div class="aspect-[3/4] bg-matte-sand relative overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=600&q=80" alt="Linen 2-Piece Set" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+            <span class="absolute top-3 left-3 bg-matte-dark text-white text-[10px] font-bold px-2.5 py-1 rounded-md uppercase tracking-wider">Clothes</span>
+          </div>
+          <div class="p-4">
+            <h3 class="font-bold text-sm text-matte-dark">2-Piece Linen Trouser Set</h3>
+            <p class="text-[11px] text-matte-muted mt-0.5">Top & Trousers Complete Set</p>
+          </div>
+        </div>
+        <div class="px-4 pb-4 pt-2 border-t border-matte-border flex items-center justify-between">
+          <span class="font-heading font-bold text-base text-matte-dark">KSh 3,200</span>
+          <button onclick="alert('Added Linen Set to cart!');" class="bg-matte-sand hover:bg-matte-dark hover:text-white text-matte-dark px-3 py-2 rounded-lg text-xs font-semibold transition">
+            <i class="fa-solid fa-plus mr-1"></i> Add
+          </button>
+        </div>
+      </div>
+
+      <div class="bg-matte-card rounded-2xl border border-matte-border overflow-hidden flex flex-col justify-between group">
+        <div>
+          <div class="aspect-[3/4] bg-matte-sand relative overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?auto=format&fit=crop&w=600&q=80" alt="White Sneakers" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+            <span class="absolute top-3 left-3 bg-matte-dark text-white text-[10px] font-bold px-2.5 py-1 rounded-md uppercase tracking-wider">Shoes</span>
+          </div>
+          <div class="p-4">
+            <h3 class="font-bold text-sm text-matte-dark">Urban Leather Sneakers</h3>
+            <p class="text-[11px] text-matte-muted mt-0.5">All-day comfortable designer fit</p>
+          </div>
+        </div>
+        <div class="px-4 pb-4 pt-2 border-t border-matte-border flex items-center justify-between">
+          <span class="font-heading font-bold text-base text-matte-dark">KSh 2,800</span>
+          <button onclick="alert('Added Sneakers to cart!');" class="bg-matte-sand hover:bg-matte-dark hover:text-white text-matte-dark px-3 py-2 rounded-lg text-xs font-semibold transition">
+            <i class="fa-solid fa-plus mr-1"></i> Add
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="salon" class="max-w-7xl mx-auto px-6 py-12 scroll-mt-20 border-t border-matte-border">
+    <div class="mb-8">
+      <span class="text-xs uppercase tracking-widest font-bold text-matte-accent block mb-1">02 / Beauty Salon</span>
+      <h2 class="font-heading text-2xl md:text-3xl font-bold text-matte-dark">Salon Treatments & Menu</h2>
+      <p class="text-xs text-matte-muted mt-1">Book professional hair, skincare, and glam treatments with our expert team.</p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+      <div class="bg-matte-card p-5 rounded-2xl border border-matte-border flex items-center justify-between">
+        <div class="flex items-center space-x-4">
+          <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=200&q=80" class="w-20 h-20 rounded-xl object-cover" alt="Facial" />
+          <div>
+            <h3 class="font-bold text-sm text-matte-dark">Deep Facial Hydration</h3>
+            <p class="text-xs text-matte-muted">Skin rejuvenation & pore cleansing</p>
+            <div class="mt-2 text-[11px] text-matte-accent font-semibold">
+              <i class="fa-regular fa-clock mr-1"></i> 60 MINS • Mudalia Karika
+            </div>
+          </div>
+        </div>
+        <div class="text-right">
+          <span class="font-heading font-bold text-base text-matte-dark block mb-2">KSh 4,500</span>
+          <a href="booking.html" class="bg-matte-dark hover:bg-matte-accent text-white text-xs font-semibold px-4 py-2 rounded-lg transition inline-block">Book</a>
+        </div>
+      </div>
+
+      <div class="bg-matte-card p-5 rounded-2xl border border-matte-border flex items-center justify-between">
+        <div class="flex items-center space-x-4">
+          <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=200&q=80" class="w-20 h-20 rounded-xl object-cover" alt="Hair Styling" />
+          <div>
+            <h3 class="font-bold text-sm text-matte-dark">Hair Wash & Styling</h3>
+            <p class="text-xs text-matte-muted">Custom blow-dry & treatment</p>
+            <div class="mt-2 text-[11px] text-matte-accent font-semibold">
+              <i class="fa-regular fa-clock mr-1"></i> 90 MINS • Nuelot Johan

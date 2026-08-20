@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LuxeGlam - Book Appointment</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            heading: ['"Syne"', 'sans-serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          },
+          colors: {
+            matte: {
+              bg: '#F5F3EF',        /* Warm matte stone background */
+              card: '#FFFFFF',      /* Crisp card container */
+              dark: '#1C1917',      /* Deep charcoal text/accents */
+              muted: '#78716C',     /* Muted subtle text */
+              border: '#E7E2D9',    /* Soft non-shiny border */
+              accent: '#8C6D58',    /* Matte mocha accent */
+              sand: '#EFECE6'       /* Soft highlight fill */
+            }
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-matte-bg text-matte-dark font-sans antialiased min-h-screen flex flex-col justify-between selection:bg-matte-accent selection:text-white">
+
+  <!-- NAVIGATION -->
+  <header class="bg-matte-bg/90 backdrop-blur-md sticky top-0 z-50 border-b border-matte-border">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      <a href="index.html" class="font-heading text-2xl font-extrabold tracking-tight text-matte-dark">
+        LUXE<span class="text-matte-accent">GLAM</span>
+      </a>
+      
+      <nav class="hidden md:flex items-center space-x-8 text-xs font-semibold uppercase tracking-wider">
+        <a href="index.html" class="text-matte-muted hover:text-matte-dark transition">Home</a>
+        <a href="booking.html" class="text-matte-accent border-b-2 border-matte-accent pb-1 font-bold">Book Appointment</a>
+        <a href="shop.html" class="text-matte-muted hover:text-matte-dark transition">Shop Clothes</a>
+        <a href="location.html" class="text-matte-muted hover:text-matte-dark transition">Locations</a>
+        <a href="contact.html" class="text-matte-muted hover:text-matte-dark transition">Contact</a>
+      </nav>
+
+      <a href="shop.html" class="relative flex items-center space-x-2 bg-matte-card border border-matte-border px-4 py-2 rounded-xl text-xs font-semibold hover:border-matte-dark transition">
+        <i class="fa-solid fa-bag-shopping text-sm text-matte-accent"></i>
+        <span>Cart</span>
+        <span class="bg-matte-dark text-white text-[10px] font-bold w-4 h-4 rounded-full flex items-center justify-center">0</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- MAIN BOOKING SECTION -->
+  <main class="max-w-4xl mx-auto px-6 py-12 flex-grow w-full">
+    
+    <!-- Section Title -->
+    <div class="text-center max-w-lg mx-auto mb-10 space-y-2">
+      <span class="text-xs uppercase tracking-widest font-bold text-matte-accent bg-matte-sand border border-matte-border px-3 py-1 rounded-full inline-block">
+        Salon Reservation
+      </span>
+      <h1 class="font-heading text-3xl sm:text-4xl font-bold text-matte-dark">Book Your Appointment</h1>
+      <p class="text-xs text-matte-muted leading-relaxed">
+        Select your required service, date, and time. We will send you an instant confirmation via SMS.
+      </p>
+    </div>
+
+    <!-- Booking Card -->
+    <div class="bg-matte-card border border-matte-border rounded-3xl p-6 sm:p-10 shadow-sm">
+      <form class="space-y-6" onsubmit="event.preventDefault(); alert('Booking submitted successfully!');">
+        
+        <!-- Personal Details Grid -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+          <div>
+            <label for="name" class="block text-xs font-semibold text-matte-dark mb-2">Full Name</label>
+            <input type="text" id="name" name="name" required placeholder="e.g., Jane Doe" class="w-full bg-matte-bg border border-matte-border rounded-xl px-4 py-3 text-xs text-matte-dark focus:outline-none focus:ring-1 focus:ring-matte-dark transition" />
+          </div>
+
+          <div>
+            <label for="phone" class="block text-xs font-semibold text-matte-dark mb-2">Phone Number</label>
+            <input type="tel" id="phone" name="phone" required placeholder="0712 345 678" class="w-full bg-matte-bg border border-matte-border rounded-xl px-4 py-3 text-xs text-matte-dark focus:outline-none focus:ring-1 focus:ring-matte-dark transition" />
+          </div>
+        </div>
+
+        <!-- Service Selection -->
+        <div>
+          <label for="service" class="block text-xs font-semibold text-matte-dark mb-2">Select Service</label>
+          <div class="relative">
+            <select id="service" name="service" required class="w-full bg-matte-bg border border-matte-border rounded-xl px-4 py-3 text-xs font-medium text-matte-dark appearance-none focus:outline-none focus:ring-1 focus:ring-matte-dark transition">
+              <option value="" disabled selected>Choose a treatment...</option>
+              <option value="haircut">Hair Styling & Cut — KSh 5,000</option>
+              <option value="makeup">Professional Makeup — KSh 3,500</option>
+              <option value="nails">Manicure & Pedicure — KSh 2,500</option>
+              <option value="facial">Deep Facial Hydration — KSh 4,500</option>
+            </select>
+            <i class="fa-solid fa-chevron-down absolute right-4 top-3.5 text-xs text-matte-muted pointer-events-none"></i>
+          </div>
+        </div>
+
+        <!-- Date & Time Grid -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+          <div>
+            <label for="date" class="block text-xs font-semibold text-matte-dark mb-2">Select Date</label>
+            <input type="date" id="date" name="date" required class="w-full bg-matte-bg border border-matte-border rounded-xl px-4 py-3 text-xs text-matte-dark focus:outline-none focus:ring-1 focus:ring-matte-dark transition" />
+          </div>
+
+          <div>
+            <label for="time" class="block text-xs font-semibold text-matte-dark mb-2">Select Time Slot</label>
+            <input type="time" id="time" name="time" required class="w-full bg-matte-bg border border-matte-border rounded-xl px-4 py-3 text-xs text-matte-dark focus:outline-none focus:ring-1 focus:ring-matte-dark transition" />
+          </div>
+        </div>
+
+        <!-- Submit Button -->
+        <div class="pt-4">
+          <button type="submit" class="w-full bg-matte-dark hover:bg-matte-accent text-white font-bold text-xs uppercase tracking-wider py-4 rounded-xl transition duration-300 shadow-sm flex items-center justify-center space-x-2">
+            <span>Confirm Booking</span>
+            <i class="fa-solid fa-arrow-right text-xs"></i>
+          </button>
+        </div>
+
+      </form>
+    </div>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-matte-dark text-white border-t border-matte-dark py-8">
+    <div class="max-w-7xl mx-auto px-6 text-center text-xs text-matte-border">
+      <p>&copy; 2026 LuxeGlam. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

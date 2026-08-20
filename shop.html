@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LuxeGlam - Shop</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            heading: ['"Syne"', 'sans-serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          },
+          colors: {
+            matte: {
+              bg: '#F5F3EF',        /* Warm matte background */
+              card: '#FFFFFF',      /* Crisp card container */
+              dark: '#1C1917',      /* Charcoal text and primary accents */
+              muted: '#78716C',     /* Muted body text */
+              border: '#E7E2D9',    /* Subtle border stroke */
+              accent: '#8C6D58',    /* Earth tone mocha accent */
+              sand: '#EFECE6'       /* Neutral container fill */
+            }
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-matte-bg text-matte-dark font-sans antialiased min-h-screen flex flex-col justify-between selection:bg-matte-accent selection:text-white">
+
+  <!-- NAVIGATION -->
+  <header class="bg-matte-bg/90 backdrop-blur-md sticky top-0 z-50 border-b border-matte-border">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      <a href="index.html" class="font-heading text-2xl font-extrabold tracking-tight text-matte-dark">
+        LUXE<span class="text-matte-accent">GLAM</span>
+      </a>
+      
+      <nav class="hidden md:flex items-center space-x-8 text-xs font-semibold uppercase tracking-wider">
+        <a href="index.html" class="text-matte-muted hover:text-matte-dark transition">Home</a>
+        <a href="booking.html" class="text-matte-muted hover:text-matte-dark transition">Book Appointment</a>
+        <a href="shop.html" class="text-matte-accent border-b-2 border-matte-accent pb-1 font-bold">Shop Clothes</a>
+        <a href="location.html" class="text-matte-muted hover:text-matte-dark transition">Locations</a>
+        <a href="contact.html" class="text-matte-muted hover:text-matte-dark transition">Contact</a>
+      </nav>
+
+      <a href="#" class="cart-btn relative flex items-center space-x-2 bg-matte-card border border-matte-border px-4 py-2 rounded-xl text-xs font-semibold hover:border-matte-dark transition">
+        <i class="fa-solid fa-bag-shopping text-sm text-matte-accent"></i>
+        <span>Cart</span>
+        <span class="bg-matte-dark text-white text-[10px] font-bold w-4 h-4 rounded-full flex items-center justify-center">0</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- SHOP SECTION -->
+  <main class="max-w-7xl mx-auto px-6 py-12 flex-grow w-full">
+    
+    <!-- Section Header -->
+    <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-4">
+      <div>
+        <span class="text-xs uppercase tracking-widest font-bold text-matte-accent bg-matte-sand border border-matte-border px-3 py-1 rounded-full inline-block mb-2">
+          Boutique Collection
+        </span>
+        <h1 class="font-heading text-3xl sm:text-4xl font-bold text-matte-dark">Latest Arrivals</h1>
+        <p class="text-xs text-matte-muted mt-1">Explore our latest luxury dresses, apparel, and daily essentials.</p>
+      </div>
+
+      <!-- Category Filters -->
+      <div class="flex flex-wrap gap-2">
+        <button class="bg-matte-dark text-white text-xs font-semibold px-4 py-2 rounded-xl">All Items</button>
+        <button class="bg-matte-card hover:bg-matte-sand border border-matte-border text-matte-dark text-xs font-semibold px-4 py-2 rounded-xl transition">Dresses</button>
+        <button class="bg-matte-card hover:bg-matte-sand border border-matte-border text-matte-dark text-xs font-semibold px-4 py-2 rounded-xl transition">Outerwear</button>
+      </div>
+    </div>
+
+    <!-- Product Grid -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+
+      <!-- Product 1 -->
+      <div class="product-card bg-matte-card rounded-2xl border border-matte-border overflow-hidden flex flex-col justify-between group shadow-sm hover:shadow-md transition duration-300">
+        <div>
+          <div class="aspect-[3/4] bg-matte-sand relative overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?auto=format&fit=crop&w=800&q=80" alt="Summer Floral Dress" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+            <span class="absolute top-3 left-3 bg-matte-dark text-white text-[10px] font-bold px-2.5 py-1 rounded-md uppercase tracking-wider">New</span>
+          </div>
+          <div class="product-info p-5">
+            <h3 class="font-heading font-bold text-base text-matte-dark">Summer Floral Dress</h3>
+            <p class="text-xs text-matte-muted mt-1">Lightweight breathable pattern dress</p>
+          </div>
+        </div>
+        <div class="px-5 pb-5 pt-2 border-t border-matte-border flex items-center justify-between">
+          <span class="price font-heading font-bold text-lg text-matte-dark">$45.00</span>
+          <button onclick="alert('Added Summer Floral Dress to cart!');" class="btn secondary-btn bg-matte-dark hover:bg-matte-accent text-white px-4 py-2.5 rounded-xl text-xs font-bold transition flex items-center space-x-1.5">
+            <i class="fa-solid fa-plus text-[10px]"></i>
+            <span>Add to Cart</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Product 2 -->
+      <div class="product-card bg-matte-card rounded-2xl border border-matte-border overflow-hidden flex flex-col justify-between group shadow-sm hover:shadow-md transition duration-300">
+        <div>
+          <div class="aspect-[3/4] bg-matte-sand relative overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1566174053879-31528523f8ae?auto=format&fit=crop&w=800&q=80" alt="Elegant Evening Gown" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+            <span class="absolute top-3 left-3 bg-matte-accent text-white text-[10px] font-bold px-2.5 py-1 rounded-md uppercase tracking-wider">Premium</span>
+          </div>
+          <div class="product-info p-5">
+            <h3 class="font-heading font-bold text-base text-matte-dark">Elegant Evening Gown</h3>
+            <p class="text-xs text-matte-muted mt-1">Tailored satin gown for formal events</p>
+          </div>
+        </div>
+        <div class="px-5 pb-5 pt-2 border-t border-matte-border flex items-center justify-between">
+          <span class="price font-heading font-bold text-lg text-matte-dark">$120.00</span>
+          <button onclick="alert('Added Elegant Evening Gown to cart!');" class="btn secondary-btn bg-matte-dark hover:bg-matte-accent text-white px-4 py-2.5 rounded-xl text-xs font-bold transition flex items-center space-x-1.5">
+            <i class="fa-solid fa-plus text-[10px]"></i>
+            <span>Add to Cart</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Product 3 -->
+      <div class="product-card bg-matte-card rounded-2xl border border-matte-border overflow-hidden flex flex-col justify-between group shadow-sm hover:shadow-md transition duration-300">
+        <div>
+          <div class="aspect-[3/4] bg-matte-sand relative overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1544441893-675973e31985?auto=format&fit=crop&w=800&q=80" alt="Casual Denim Jacket" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+            <span class="absolute top-3 left-3 bg-matte-dark text-white text-[10px] font-bold px-2.5 py-1 rounded-md uppercase tracking-wider">Essential</span>
+          </div>
+          <div class="product-info p-5">
+            <h3 class="font-heading font-bold text-base text-matte-dark">Casual Denim Jacket</h3>
+            <p class="text-xs text-matte-muted mt-1">Classic fit heavy-wash denim outer layer</p>
+          </div>
+        </div>
+        <div class="px-5 pb-5 pt-2 border-t border-matte-border flex items-center justify-between">
+          <span class="price font-heading font-bold text-lg text-matte-dark">$65.00</span>
+          <button onclick="alert('Added Casual Denim Jacket to cart!');" class="btn secondary-btn bg-matte-dark hover:bg-matte-accent text-white px-4 py-2.5 rounded-xl text-xs font-bold transition flex items-center space-x-1.5">
+            <i class="fa-solid fa-plus text-[10px]"></i>
+            <span>Add to Cart</span>
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-matte-dark text-white border-t border-matte-dark py-8">
+    <div class="max-w-7xl mx-auto px-6 text-center text-xs text-matte-border">
+      <p>&copy; 2026 LuxeGlam. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,11 @@
+/* Add to existing CSS */
+.logo a {
+  text-decoration: none;
+  color: #222;
+}
+
+.navbar nav a.active {
+  color: #d4af37; /* Highlights the current page in gold */
+  border-bottom: 2px solid #d4af37;
+  padding-bottom: 5px;
+}

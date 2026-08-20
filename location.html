@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LuxeGlam - Kakuma 3 Market Branch</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            heading: ['"Syne"', 'sans-serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          },
+          colors: {
+            matte: {
+              bg: '#F5F3EF',        /* Warm matte stone background */
+              card: '#FFFFFF',      /* Crisp card container */
+              dark: '#1C1917',      /* Charcoal text and primary accents */
+              muted: '#78716C',     /* Muted body text */
+              border: '#E7E2D9',    /* Subtle border stroke */
+              accent: '#8C6D58',    /* Earth tone mocha accent */
+              sand: '#EFECE6'       /* Neutral container fill */
+            }
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-matte-bg text-matte-dark font-sans antialiased min-h-screen flex flex-col justify-between selection:bg-matte-accent selection:text-white">
+
+  <!-- TOP LOCATION TICKER -->
+  <div class="bg-matte-dark text-white text-[11px] py-2 px-6">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2">
+      <div class="flex items-center space-x-2">
+        <i class="fa-solid fa-location-dot text-matte-accent"></i>
+        <span><strong>Kakuma 3 Market Branch</strong> — Turkana County, Kenya</span>
+      </div>
+      <div class="flex items-center space-x-4">
+        <a href="tel:+254700000000" class="hover:text-matte-accent transition"><i class="fa-solid fa-phone mr-1"></i> +254 700 000 000</a>
+        <span>•</span>
+        <span>Mon - Sat: 8:00 AM - 6:30 PM</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- NAVIGATION -->
+  <header class="bg-matte-bg/90 backdrop-blur-md sticky top-0 z-50 border-b border-matte-border">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      <a href="index.html" class="font-heading text-2xl font-extrabold tracking-tight text-matte-dark">
+        LUXE<span class="text-matte-accent">GLAM</span>
+      </a>
+      
+      <nav class="hidden md:flex items-center space-x-8 text-xs font-semibold uppercase tracking-wider">
+        <a href="index.html" class="text-matte-muted hover:text-matte-dark transition">Home</a>
+        <a href="booking.html" class="text-matte-muted hover:text-matte-dark transition">Book Appointment</a>
+        <a href="shop.html" class="text-matte-muted hover:text-matte-dark transition">Shop Clothes</a>
+        <a href="location.html" class="text-matte-accent border-b-2 border-matte-accent pb-1 font-bold">Kakuma 3 Branch</a>
+        <a href="contact.html" class="text-matte-muted hover:text-matte-dark transition">Contact</a>
+      </nav>
+
+      <a href="shop.html" class="relative flex items-center space-x-2 bg-matte-card border border-matte-border px-4 py-2 rounded-xl text-xs font-semibold hover:border-matte-dark transition">
+        <i class="fa-solid fa-bag-shopping text-sm text-matte-accent"></i>
+        <span>Cart</span>
+        <span class="bg-matte-dark text-white text-[10px] font-bold w-4 h-4 rounded-full flex items-center justify-center">0</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- MAIN LOCATION SECTION -->
+  <main class="max-w-7xl mx-auto px-6 py-12 flex-grow w-full">
+    
+    <!-- Section Header -->
+    <div class="text-center max-w-2xl mx-auto mb-12 space-y-3">
+      <span class="text-xs uppercase tracking-widest font-bold text-matte-accent bg-matte-sand border border-matte-border px-3.5 py-1.5 rounded-full inline-block">
+        Turkana County Hub
+      </span>
+      <h1 class="font-heading text-3xl sm:text-4xl font-bold text-matte-dark">Kakuma 3 Market Branch</h1>
+      <p class="text-xs text-matte-muted leading-relaxed">
+        Your local destination for premium salon services, authentic skincare essentials, and curated fashion items in Kakuma 3.
+      </p>
+    </div>
+
+    <!-- Location Overview Grid -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+
+      <!-- Left Column: Location Details & Hours -->
+      <div class="lg:col-span-5 space-y-6">
+        
+        <!-- Address Card -->
+        <div class="bg-matte-dark text-white p-6 sm:p-8 rounded-3xl space-y-5">
+          <div class="flex items-center space-x-3">
+            <div class="p-3 bg-matte-accent rounded-xl text-white">
+              <i class="fa-solid fa-shop text-lg"></i>
+            </div>
+            <div>
+              <h2 class="font-heading font-bold text-lg">Main Market Hub</h2>
+              <p class="text-xs text-matte-border">Kakuma 3 Commercial Zone</p>
+            </div>
+          </div>
+
+          <div class="border-t border-white/10 pt-4 space-y-3 text-xs text-matte-border">
+            <div class="flex items-start space-x-3">
+              <i class="fa-solid fa-location-dot mt-0.5 text-matte-accent"></i>
+              <div>
+                <p class="font-semibold text-white">Physical Address</p>
+                <p>Kakuma 3 Market, Main Street (Opposite Main Commercial Center), Kakuma, Kenya.</p>
+              </div>
+            </div>
+
+            <div class="flex items-start space-x-3">
+              <i class="fa-solid fa-phone mt-0.5 text-matte-accent"></i>
+              <div>
+                <p class="font-semibold text-white">Direct Phone & M-Pesa</p>
+                <p>+254 700 000 000 / +254 711 000 000</p>
+              </div>
+            </div>
+
+            <div class="flex items-start space-x-3">
+              <i class="fa-solid fa-truck-fast mt-0.5 text-matte-accent"></i>
+              <div>
+                <p class="font-semibold text-white">Pickup & Delivery Services</p>
+                <p>Same-day pickup for clothing and cosmetics across Kakuma 1, 2, 3 & 4.</p>
+              </div>
+            </div>
+          </div>
+
+          <a href="booking.html" class="block w-full text-center bg-matte-accent hover:bg-white hover:text-matte-dark text-white font-bold text-xs uppercase tracking-wider py-3.5 rounded-xl transition duration-300">
+            Book Kakuma Salon Service
+          </a>
+        </div>
+
+        <!-- Operating Hours Card -->
+        <div class="bg-matte-card border border-matte-border p-6 rounded-3xl space-y-4">
+          <h3 class="font-heading font-bold text-sm text-matte-dark flex items-center space-x-2">
+            <i class="fa-regular fa-clock text-matte-accent"></i>
+            <span>Kakuma 3 Opening Hours</span>
+          </h3>
+
+          <div class="space-y-2 text-xs divide-y divide-matte-border">
+            <div class="flex justify-between pt-2">
+              <span class="text-matte-muted">Monday – Thursday</span>
+              <span class="font-semibold text-matte-dark">8:00 AM – 6:30 PM</span>
+            </div>
+            <div class="flex justify-between pt-2">
+              <span class="text-matte-muted">Friday – Saturday</span>
+              <span class="font-semibold text-matte-dark">8:00 AM – 7:00 PM</span>
+            </div>
+            <div class="flex justify-between pt-2">
+              <span class="text-matte-muted">Sunday</span>
+              <span class="font-semibold text-matte-accent">Closed (VIP Bookings Only)</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Right Column: Services Available & Direct Inquiry Form -->
+      <div class="lg:col-span-7 space-y-6">
+
+        <!-- Available Services at Kakuma 3 -->
+        <div class="bg-matte-card border border-matte-border rounded-3xl p-6 sm:p-8">
+          <h3 class="font-heading font-bold text-lg text-matte-dark mb-4">Available at Kakuma 3 Branch</h3>
+          
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+            <div class="bg-matte-sand p-4 rounded-2xl border border-matte-border text-center space-y-2">
+              <i class="fa-solid fa-scissors text-xl text-matte-accent"></i>
+              <h4 class="font-bold text-xs text-matte-dark">Beauty Salon</h4>
+              <p class="text-[11px] text-matte-muted">Styling, Braids, Facials & Nails</p>
+            </div>
+
+            <div class="bg-matte-sand p-4 rounded-2xl border border-matte-border text-center space-y-2">
+              <i class="fa-solid fa-shirt text-xl text-matte-accent"></i>
+              <h4 class="font-bold text-xs text-matte-dark">Fashion Boutique</h4>
+              <p class="text-[11px] text-matte-muted">Dresses, Shoes & Outfits</p>
+            </div>
+
+            <div class="bg-matte-sand p-4 rounded-2xl border border-matte-border text-center space-y-2">
+              <i class="fa-solid fa-pump-soap text-xl text-matte-accent"></i>
+              <h4 class="font-bold text-xs text-matte-dark">Genuine Skincare</h4>
+              <p class="text-[11px] text-matte-muted">COSRX, Garnier, CeraVe & Sunscreen</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Kakuma Branch Direct Contact Form -->
+        <div class="bg-matte-card border border-matte-border rounded-3xl p-6 sm:p-8">
+          <h3 class="font-heading font-bold text-lg text-matte-dark mb-1">Contact Kakuma 3 Team</h3>
+          <p class="text-xs text-matte-muted mb-6">Send an inquiry about item stock, sizing, or salon availability in Kakuma 3.</p>
+
+          <form class="space-y-4" onsubmit="event.preventDefault(); alert('Message sent to Kakuma 3 branch!');">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="k-name" class="block text-xs font-semibold text-matte-dark mb-1.5">Your Name</label>
+                <input type="text" id="k-name" required placeholder="e.g. Mary" class="w-full bg-matte-bg border border-matte-border rounded-xl px-4 py-3 text-xs text-matte-dark focus:outline-none focus:ring-1 focus:ring-matte-dark transition" />
+              </div>
+
+              <div>
+                <label for="k-phone" class="block text-xs font-semibold text-matte-dark mb-1.5">Phone Number</label>
+                <input type="tel" id="k-phone" required placeholder="0700 000 000" class="w-full bg-matte-bg border border-matte-border rounded-xl px-4 py-3 text-xs text-matte-dark focus:outline-none focus:ring-1 focus:ring-matte-dark transition" />
+              </div>
+            </div>
+
+            <div>
+              <label for="k-topic" class="block text-xs font-semibold text-matte-dark mb-1.5">Inquiry Type</label>
+              <select id="k-topic" class="w-full bg-matte-bg border border-matte-border rounded-xl px-4 py-3 text-xs text-matte-dark focus:outline-none focus:ring-1 focus:ring-matte-dark transition">
+                <option value="appointment">Salon Appointment Query</option>
+                <option value="fashion">Clothes & Shoe Availability</option>
+                <option value="skincare">Skincare Product Check</option>
+                <option value="delivery">Pickup & Delivery in Kakuma</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="k-message" class="block text-xs font-semibold text-matte-dark mb-1.5">Message</label>
+              <textarea id="k-message" rows="3" required placeholder="Ask about dress sizes, salon slots, or skincare stock..." class="w-full bg-matte-bg border border-matte-border rounded-xl p-3.5 text-xs text-matte-dark focus:outline-none focus:ring-1 focus:ring-matte-dark transition"></textarea>
+            </div>
+
+            <button type="submit" class="bg-matte-dark hover:bg-matte-accent text-white font-bold text-xs uppercase tracking-wider px-8 py-3.5 rounded-xl transition shadow-sm">
+              Send Message to Kakuma Branch
+            </button>
+          </form>
+        </div>
+
+      </div>
+
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-matte-dark text-white border-t border-matte-dark py-8">
+    <div class="max-w-7xl mx-auto px-6 text-center text-xs text-matte-border">
+      <p>&copy; 2026 LuxeGlam Kenya. Kakuma 3 Market Branch.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
